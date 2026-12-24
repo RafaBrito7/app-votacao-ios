@@ -1,0 +1,10 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, sans-serif; color: #111827; background: #f3f4f6; }
+* { box-sizing: border-box; } body { margin: 0; } .app { max-width: 620px; margin: auto; padding: 24px 16px 40px; }
+header { color: white; background: #111827; margin: -24px -16px 24px; padding: 28px 20px 22px; } h1 { margin: 0; font-size: 28px; } h2 { margin-top: 0; }
+.card { background: white; border-radius: 16px; padding: 18px; margin-bottom: 16px; box-shadow: 0 2px 12px #00000012; }
+input { width: 100%; padding: 13px; border: 1px solid #d1d5db; border-radius: 10px; font-size: 16px; margin-bottom: 10px; }
+.candidate-row { display: flex; gap: 8px; } .candidate-row input { flex: 1; } button { border: 0; border-radius: 10px; padding: 13px 15px; font-size: 16px; font-weight: 600; background: #e5e7eb; }
+button.primary { width: 100%; color: white; background: #2563eb; margin-top: 12px; } button:disabled { opacity: .45; }
+ul { padding-left: 22px; } li { padding: 5px 0; } .category-item { padding: 12px 0; border-bottom: 1px solid #e5e7eb; } .category-item:last-child { border: 0; }
+.vote-button { display: block; width: 100%; margin: 10px 0; background: white; border: 2px solid #2563eb; color: #1d4ed8; } .hint, #progress { text-align: center; color: #6b7280; }
+.result { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #e5e7eb; } .winner { font-weight: 700; }
